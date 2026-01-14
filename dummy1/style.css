@@ -1,0 +1,25 @@
+h1
+{
+    background-color:rgb(255,0,255);
+    font-size:100px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight:bold;/*<b>*//*100,200,300,700,900*/
+    font-style: italic;/*<i>*/
+}
+p{
+    color:navy;
+    text-align:center;
+    text-transform: uppercase;
+    line-height: 30px;
+    /* word-spacing: 50px; */
+    letter-spacing:30px ;
+    text-decoration-line:underline;
+    text-decoration-color: blue;
+    text-decoration-style:wavy;
+    text-decoration:overline blue wavy 5  px ;
+    background-image:url(fig.png);
+    background-repeat:repeat;
+    background-position: center;
+    background-size: contain;
+    height: 800px;
+}
